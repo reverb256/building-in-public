@@ -1,21 +1,23 @@
 # building-in-public
 
-> The source of truth for Reverb256 content. What we ship, what breaks, what we
-> learn.
+> The raw-context archive Reverb256 content is drawn from. What we build, what
+> breaks, what we measure, what we decide.
 
-This repo is the canonical origin for Reverb256 public content: essays, release
-notes, build logs, and the decisions behind them.
+This repo is the raw material underneath Reverb256 public content. Finished
+pieces are drawn from here and published downstream through the normal gates.
 
 ## For agents
 
-- Content lives under `content/`, one piece per file.
-- Each piece has frontmatter: `title`, `date`, `status`, `surfaces`.
-- Status is honest: `draft`, `reviewed`, `published`. "Published" means live and
-  measured, not staged.
-- Voice: verdict first, plain words, no corporate vocab, no em dashes.
+- Raw context lives under `context/`, one unit per file.
+- Frontmatter: `date`, `kind`, `subject`, `sources`.
+- `kind`: `build-log`, `incident`, `decision`, `measurement`, `observation`.
+- `sources` are receipts: repo, PR, log, or host. Raw context points at evidence.
+- Raw means real. Captured as it happened. Never a measurement you did not take.
+- This is not a publishing surface. Content is written downstream and published
+  via the blog PR gate.
 
-## Surfaces
+## Relationship
 
-This content mirrors to reverb256.ca (blog), socials, and Substack. This repo is
-the origin; those are mirrors. If a surface disagrees with this repo, this repo
-wins.
+Fleet work happens, is captured here, drawn from into drafts, published via the
+gate, syndicated to socials. If you are looking for finished articles, they are
+not here; this is the raw material they come from.
