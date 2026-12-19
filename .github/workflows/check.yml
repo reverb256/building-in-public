@@ -1,0 +1,28 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required docs
+        run: |
+          set -euo pipefail
+          for f in AGENTS.md README.md llms.txt context/README.md; do
+            test -s "$f" || { echo "missing or empty: $f"; exit 1; }
+          done
+          if grep -nE '[[:blank:]]+$' AGENTS.md README.md llms.txt context/README.md; then
+            echo "trailing whitespace found"; exit 1
+          fi
+          echo "docs check passed"
