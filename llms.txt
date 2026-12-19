@@ -1,0 +1,21 @@
+# building-in-public
+
+> The source of truth for Reverb256 content. What we ship, what breaks, what we
+> learn.
+
+This repo is the canonical origin for Reverb256 public content: essays, release
+notes, build logs, and the decisions behind them.
+
+## For agents
+
+- Content lives under `content/`, one piece per file.
+- Each piece has frontmatter: `title`, `date`, `status`, `surfaces`.
+- Status is honest: `draft`, `reviewed`, `published`. "Published" means live and
+  measured, not staged.
+- Voice: verdict first, plain words, no corporate vocab, no em dashes.
+
+## Surfaces
+
+This content mirrors to reverb256.ca (blog), socials, and Substack. This repo is
+the origin; those are mirrors. If a surface disagrees with this repo, this repo
+wins.
