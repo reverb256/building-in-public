@@ -20,8 +20,9 @@ input, not the outlet. Finished pieces are written downstream (drafts in
   evidence.
 - Raw means real. Capture it as it happened. Never write up a measurement you
   did not take. No invented names, no placeholder that ships.
-- Voice: apply the Jeremy Voice Guide. Verdict first, plain words, no corporate
-  vocab, no em dashes, dry humour where it fits.
+- Voice: verdict first, plain words, no corporate vocabulary, no em dashes,
+  dry humour where it fits.
+- Public files carry no personal names, private hostnames, or credentials.
 
 ## Drawing from this repo
 
